@@ -1,0 +1,28 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f7f9ff"/><stop offset="1" stop-color="#edf3ff"/></linearGradient>
+ <linearGradient id="hero" x2="1" y2="1"><stop stop-color="#6c63ff"/><stop offset="1" stop-color="#3588f5"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#25355f" flood-opacity=".12"/></filter>
+ <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8a9ac0"/></marker>
+</defs>
+<rect width="1400" height="820" rx="28" fill="url(#bg)"/>
+<text x="700" y="76" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#182443">How an Agentic Flow Works</text>
+<text x="700" y="111" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="17" fill="#667493">A coordinator plans, delegates, checks, and returns a grounded result</text>
+<!-- arrows -->
+<g fill="none" stroke="#8a9ac0" stroke-width="3" marker-end="url(#arr)">
+ <path d="M280 238H410"/><path d="M650 238H780"/><path d="M1030 238H1148"/>
+ <path d="M900 300V397H720"/><path d="M500 452H360"/><path d="M900 505V584H760"/>
+ <path d="M525 622H405"/><path d="M276 570V310"/>
+</g>
+<!-- nodes -->
+<g filter="url(#shadow)" font-family="Inter,Arial,sans-serif">
+ <rect x="70" y="190" width="210" height="96" rx="20" fill="#fff"/><circle cx="112" cy="238" r="21" fill="#e9edff"/><text x="112" y="246" text-anchor="middle" font-size="22" fill="#5551dc">✦</text><text x="148" y="232" font-size="18" font-weight="700" fill="#182443">User request</text><text x="148" y="256" font-size="13" fill="#667493">Goal + context</text>
+ <rect x="410" y="170" width="240" height="136" rx="22" fill="url(#hero)"/><circle cx="450" cy="215" r="19" fill="#ffffff" fill-opacity=".2"/><text x="450" y="222" text-anchor="middle" font-size="20" fill="#fff">✧</text><text x="480" y="218" font-size="19" font-weight="700" fill="#fff">Orchestrator</text><text x="438" y="255" font-size="14" fill="#edf2ff">Understand · plan · delegate</text><text x="438" y="278" font-size="14" fill="#edf2ff">Track progress · synthesize</text>
+ <rect x="780" y="170" width="250" height="136" rx="22" fill="#fff"/><text x="905" y="202" text-anchor="middle" font-size="17" font-weight="700" fill="#182443">Specialist agents</text><rect x="800" y="222" width="98" height="34" rx="12" fill="#eef4ff"/><text x="849" y="244" text-anchor="middle" font-size="13" fill="#4268bb">Research</text><rect x="910" y="222" width="98" height="34" rx="12" fill="#f2edff"/><text x="959" y="244" text-anchor="middle" font-size="13" fill="#7452bd">Coding</text><rect x="855" y="264" width="98" height="28" rx="10" fill="#e9f8f3"/><text x="904" y="283" text-anchor="middle" font-size="12" fill="#32846b">Analysis</text>
+ <rect x="1148" y="190" width="190" height="96" rx="20" fill="#fff"/><circle cx="1187" cy="238" r="20" fill="#e8f8ef"/><text x="1187" y="245" text-anchor="middle" font-size="19" fill="#2d9b69">✓</text><text x="1218" y="232" font-size="17" font-weight="700" fill="#182443">Final result</text><text x="1218" y="256" font-size="13" fill="#667493">Useful, checked output</text>
+ <rect x="690" y="397" width="420" height="108" rx="20" fill="#fff"/><text x="900" y="431" text-anchor="middle" font-size="17" font-weight="700" fill="#182443">Tools &amp; information</text><text x="900" y="462" text-anchor="middle" font-size="14" fill="#667493">Search · APIs · files · code · databases</text><text x="900" y="484" text-anchor="middle" font-size="12" fill="#8995af">Agents act through tools, then return observations</text>
+ <rect x="170" y="397" width="360" height="108" rx="20" fill="#fff"/><text x="350" y="431" text-anchor="middle" font-size="17" font-weight="700" fill="#182443">Review &amp; guardrails</text><text x="350" y="462" text-anchor="middle" font-size="14" fill="#667493">Validate evidence · follow policy</text><text x="350" y="484" text-anchor="middle" font-size="12" fill="#8995af">Escalate when judgment or approval is needed</text>
+ <rect x="525" y="584" width="470" height="86" rx="20" fill="#fff"/><text x="760" y="618" text-anchor="middle" font-size="17" font-weight="700" fill="#182443">Observe → adapt → repeat</text><text x="760" y="645" text-anchor="middle" font-size="14" fill="#667493">Results feed the next decision until the goal is met</text>
+</g>
+<text x="700" y="746" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13" fill="#8290ac">Human stays in control of the goal and important decisions</text>
+</svg>

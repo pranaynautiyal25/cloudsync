@@ -1,0 +1,33 @@
+{
+    "NSIT_Cloud.md": {
+        "sha256": "e4ab916d64f9a8b889297742800a1ff8a8219739b51871dd5d887cbed7feb031",
+        "point_ids": [
+            "d5784b55-8a68-56ec-83fb-4e8a5a3f0b7b",
+            "c2b0d766-8568-5620-9e5b-d4d65b9f20cc",
+            "72934b0e-56a0-5543-aeac-bb7f9d5396f8",
+            "2a22be0f-5289-5170-ab13-f83e34db9e29",
+            "35ee1950-8cfb-578c-9dbd-849ff3763706",
+            "46c7dc06-b969-553d-91a6-faed06351796",
+            "744d9fd3-ff10-51f3-bfb1-c5a958694fb9",
+            "024f0707-61fa-5f33-b1fc-d86e50d38159",
+            "08a26ebd-05cb-5b6f-b46e-ab594d74497c",
+            "150f22b6-1848-5dcd-93ef-c10bbc0b22ee",
+            "9020f5b3-9bb3-5649-a38d-031963294e5b",
+            "39840d5c-de58-5f19-9b36-41686c9e2a03",
+            "04b31c0a-b9dd-5c5d-a1a6-0fc8c9c92b0f",
+            "b71a9417-de6e-5be2-917b-26d94de48170",
+            "a32bc1ab-c0a4-5caa-8782-dc4289f194d6",
+            "1c7d1d9d-fe6a-5374-b57d-be3955929782",
+            "7e245bf6-85e0-5663-8001-ed333a1985f0",
+            "2b1877c1-e107-5674-b6b8-17538cd4a9ff",
+            "ef5dc7fd-913a-560e-bb86-73b3357b4d90",
+            "c5079e41-06b0-5310-bef3-ab06056eb8e0",
+            "ccc8b365-bdf8-5f23-ade9-e683cb2e9bc5",
+            "4e52bcbb-f326-536f-aa50-4b642e7a4fcc",
+            "ff929cbc-4be4-5f2f-a7f3-5264f5132f8c",
+            "5e008fff-a7de-5a36-8165-171a57fda51b",
+            "41bc7f9b-4706-5618-a79e-2f57060da1e8"
+        ],
+        "total_chunks": 25
+    }
+}

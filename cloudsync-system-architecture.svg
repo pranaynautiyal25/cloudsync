@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">CloudSync System Architecture</title>
+  <desc id="desc">Architecture diagram showing the CloudSync web app, central backend, three cloud provider services and databases, agentic automation, and RAG chatbot services.</desc>
+  <defs>
+    <style>
+      text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#172033}.title{font-size:34px;font-weight:700}.subtitle{font-size:15px;fill:#536178}.heading{font-size:17px;font-weight:700}.body{font-size:13px;fill:#39465c}.small{font-size:11px;fill:#536178}.box{stroke-width:2}.arrow{fill:none;stroke:#52627a;stroke-width:2;marker-end:url(#arrow)}.dashed{stroke-dasharray:7 6}.group{fill:#f7f9fc;stroke:#d8e0ec;stroke-width:1.5}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52627a"/></marker>
+    <marker id="blueArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#fff"/>
+  <text x="60" y="62" class="title">CloudSync System Architecture</text>
+  <text x="60" y="91" class="subtitle">Unified cloud resource comparison, instance management, agentic creation, and RAG assistance</text>
+
+  <!-- User and frontend -->
+  <rect x="60" y="400" width="120" height="70" rx="14" fill="#f1f5f9" stroke="#94a3b8" class="box"/>
+  <text x="120" y="430" text-anchor="middle" class="heading">User</text>
+  <text x="120" y="451" text-anchor="middle" class="small">Cloud operator</text>
+
+  <rect x="240" y="350" width="260" height="170" rx="16" fill="#eef2ff" stroke="#6366f1" class="box"/>
+  <text x="370" y="385" text-anchor="middle" class="heading">CloudSync Web App</text>
+  <text x="370" y="410" text-anchor="middle" class="body">React + Vite</text>
+  <text x="370" y="440" text-anchor="middle" class="body">Provider comparison · instance management</text>
+  <text x="370" y="462" text-anchor="middle" class="body">History · event activity · chat</text>
+  <text x="370" y="492" text-anchor="middle" class="small">Manual and automated creation</text>
+  <path d="M180 435 H235" class="arrow"/>
+
+  <!-- Main backend -->
+  <rect x="590" y="330" width="300" height="210" rx="16" fill="#eff6ff" stroke="#3b82f6" class="box"/>
+  <text x="740" y="365" text-anchor="middle" class="heading">CloudSync Main Backend</text>
+  <text x="740" y="390" text-anchor="middle" class="body">Node.js + Express</text>
+  <text x="740" y="422" text-anchor="middle" class="body">Authentication and API orchestration</text>
+  <text x="740" y="444" text-anchor="middle" class="body">Stats aggregation and instance actions</text>
+  <text x="740" y="466" text-anchor="middle" class="body">History and activity log handling</text>
+  <text x="740" y="505" text-anchor="middle" class="small">SSE streams for live statistics and events</text>
+  <path d="M500 435 H585" class="arrow"/>
+  <text x="542" y="423" text-anchor="middle" class="small">API requests</text>
+
+  <rect x="620" y="590" width="240" height="105" rx="14" fill="#fff7ed" stroke="#f97316" class="box"/>
+  <ellipse cx="740" cy="612" rx="92" ry="13" fill="#ffedd5" stroke="#f97316" stroke-width="1.5"/>
+  <text x="740" y="643" text-anchor="middle" class="heading">CloudSync MongoDB</text>
+  <text x="740" y="668" text-anchor="middle" class="body">Users · instances · user activity</text>
+  <path d="M740 540 V585" class="arrow"/>
+
+  <!-- Provider services -->
+  <rect x="1000" y="145" width="540" height="360" rx="18" class="group"/>
+  <text x="1025" y="178" class="heading">Provider Services (separately deployed)</text>
+  <rect x="1030" y="205" width="220" height="115" rx="14" fill="#f5f3ff" stroke="#8b5cf6" class="box"/>
+  <text x="1140" y="238" text-anchor="middle" class="heading">Ideal Provider</text>
+  <text x="1140" y="262" text-anchor="middle" class="body">Service API</text>
+  <text x="1140" y="285" text-anchor="middle" class="small">Stats and resource operations</text>
+  <rect x="1280" y="205" width="220" height="115" rx="14" fill="#fff7ed" stroke="#f97316" class="box"/>
+  <text x="1390" y="238" text-anchor="middle" class="heading">Cloudflare</text>
+  <text x="1390" y="262" text-anchor="middle" class="body">Service API</text>
+  <text x="1390" y="285" text-anchor="middle" class="small">API-backed partial statistics</text>
+  <rect x="1155" y="350" width="220" height="115" rx="14" fill="#eff6ff" stroke="#4285f4" class="box"/>
+  <text x="1265" y="383" text-anchor="middle" class="heading">Google Cloud</text>
+  <text x="1265" y="407" text-anchor="middle" class="body">Service API</text>
+  <text x="1265" y="430" text-anchor="middle" class="small">API-backed partial statistics</text>
+  <path d="M1070 320 v20 h-20 v55" class="arrow"/>
+  <path d="M1450 320 v20 h30 v55" class="arrow"/>
+  <path d="M1265 465 v12" class="arrow"/>
+  <rect x="1020" y="478" width="230" height="18" rx="8" fill="#ffedd5" stroke="#f97316"/>
+  <rect x="1290" y="478" width="230" height="18" rx="8" fill="#ffedd5" stroke="#f97316"/>
+  <text x="1135" y="492" text-anchor="middle" class="small">Provider 1 database</text>
+  <text x="1405" y="492" text-anchor="middle" class="small">Provider 2 database</text>
+  <rect x="1155" y="505" width="220" height="18" rx="8" fill="#ffedd5" stroke="#f97316"/>
+  <text x="1265" y="519" text-anchor="middle" class="small">Provider 3 database</text>
+
+  <!-- Backend to providers -->
+  <path d="M890 370 C930 370 950 260 1025 260" class="arrow"/>
+  <path d="M890 410 C950 410 1190 260 1275 260" class="arrow"/>
+  <path d="M890 450 C970 450 1040 405 1150 405" class="arrow"/>
+  <text x="958" y="341" text-anchor="middle" class="small">Stats · create/manage · live status/logs</text>
+
+  <!-- Agentic workflow -->
+  <rect x="245" y="650" width="300" height="180" rx="16" fill="#ecfdf5" stroke="#10b981" class="box"/>
+  <text x="395" y="686" text-anchor="middle" class="heading">Agentic Automation Service</text>
+  <text x="395" y="711" text-anchor="middle" class="body">FastAPI + LangGraph + LangChain</text>
+  <text x="395" y="742" text-anchor="middle" class="body">Compare metrics and priorities</text>
+  <text x="395" y="764" text-anchor="middle" class="body">Recommend provider and create instance</text>
+  <text x="395" y="800" text-anchor="middle" class="small">Streams workflow progress to the UI</text>
+  <path d="M370 520 C370 575 395 590 395 645" class="arrow"/>
+  <text x="340" y="580" class="small">Creation request</text>
+  <path d="M545 695 C700 695 900 600 1060 495" class="arrow dashed"/>
+  <text x="835" y="634" text-anchor="middle" class="small">Provider API creation call</text>
+  <path d="M545 780 C570 780 590 730 620 680" class="arrow dashed"/>
+  <text x="575" y="765" class="small">Successful instance saved</text>
+
+  <!-- RAG chatbot -->
+  <rect x="980" y="600" width="280" height="170" rx="16" fill="#fdf2f8" stroke="#ec4899" class="box"/>
+  <text x="1120" y="636" text-anchor="middle" class="heading">Chatbot Service</text>
+  <text x="1120" y="661" text-anchor="middle" class="body">FastAPI + RAG pipeline</text>
+  <text x="1120" y="692" text-anchor="middle" class="body">Embed query · retrieve context</text>
+  <text x="1120" y="714" text-anchor="middle" class="body">Generate answer with sources</text>
+  <text x="1120" y="747" text-anchor="middle" class="small">Cohere embeddings · Groq LLM</text>
+  <path d="M500 480 C680 570 805 650 975 670" class="arrow"/>
+  <text x="725" y="584" text-anchor="middle" class="small">Question + selected context</text>
+  <path d="M975 705 C800 710 650 560 500 485" class="arrow dashed"/>
+  <text x="725" y="725" text-anchor="middle" class="small">Answer + sources</text>
+
+  <rect x="1330" y="620" width="200" height="85" rx="14" fill="#f0fdfa" stroke="#14b8a6" class="box"/>
+  <text x="1430" y="652" text-anchor="middle" class="heading">Qdrant</text>
+  <text x="1430" y="677" text-anchor="middle" class="body">Vector database</text>
+  <path d="M1260 670 H1325" class="arrow"/>
+  <text x="1293" y="657" text-anchor="middle" class="small">Retrieve</text>
+
+  <rect x="1330" y="755" width="200" height="75" rx="14" fill="#f8fafc" stroke="#94a3b8" class="box"/>
+  <text x="1430" y="785" text-anchor="middle" class="heading">Reference Documents</text>
+  <text x="1430" y="809" text-anchor="middle" class="small">PDF · DOCX · TXT · Markdown</text>
+  <path d="M1430 750 V710" class="arrow"/>
+  <text x="1455" y="738" class="small">Ingest / embed</text>
+
+  <!-- Note -->
+  <text x="60" y="950" class="small">Provider services and their separate databases are represented from the project description; their implementation was not present in the inspected workspace.</text>
+</svg>

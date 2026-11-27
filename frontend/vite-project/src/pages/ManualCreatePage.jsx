@@ -31,7 +31,7 @@ function ManualCreatePage() {
 
   return (
     <div>
-      <h2>Create an instance</h2>
+      <h2>Create an object</h2>
 
       <form className="card form-card" onSubmit={submit}>
         <label htmlFor="serviceId">Service</label>
@@ -53,7 +53,7 @@ function ManualCreatePage() {
 
         {error && <p className="error">{error}</p>}
         <button className="btn btn-primary" type="submit" disabled={loading}>
-          {loading ? 'Creating...' : 'Create instance'}
+          {loading ? 'Creating...' : 'Create object'}
         </button>
       </form>
 
@@ -64,7 +64,7 @@ function ManualCreatePage() {
           <div className="key-actions">
             {created.apiKey && <button className="btn btn-primary btn-small" onClick={copyKey}>{copied ? 'Copied' : 'Copy'}</button>}
             <Link className="btn btn-ghost btn-small" to={`/dashboard/instances/${created.instanceId}`}>
-              Open instance
+              Open object
             </Link>
           </div>
           {created.apiKey && <p className="muted">This key is shown only once.</p>}

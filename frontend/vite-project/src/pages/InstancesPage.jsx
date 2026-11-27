@@ -24,12 +24,12 @@ function InstancesPage() {
 
   return (
     <div>
-      <h2>Your instances</h2>
+      <h2>Your objects</h2>
 
       {instances.length === 0 ? (
         <div className="card empty">
-          <p>No instances yet.</p>
-          <Link className="btn btn-primary" to="/dashboard/create/manual">Create manual</Link>
+          <p>No objects yet.</p>
+          <Link className="btn btn-primary" to="/dashboard/create/manual">Create object</Link>
         </div>
       ) : (
         <ul className="instance-list">

@@ -97,7 +97,7 @@ function InstancePage() {
   }
 
   async function handleDelete() {
-    if (!window.confirm('Delete this instance? This cannot be undone.')) return;
+    if (!window.confirm('Delete this object? This cannot be undone.')) return;
     setBusy(true);
     try {
       await deleteInstance(id);
@@ -134,7 +134,7 @@ function InstancePage() {
 
       {error && <p className="error">{error}</p>}
       {!serviceOnline && <p className="banner">{serviceName} is not reachable. Showing saved details only.</p>}
-      {status === 'halted' && serviceOnline && <p className="banner">This instance is paused, so its stats stay still.</p>}
+      {status === 'halted' && serviceOnline && <p className="banner">This object is paused, so its stats stay still.</p>}
 
       <div className="instance-grid">
         <div className="metric-stack">
@@ -148,7 +148,7 @@ function InstancePage() {
           ))}
         </div>
 
-        {/* key makes the panel restart if you open another instance */}
+        {/* key makes the panel restart if you open another object */}
         <InstanceActivity key={id} instanceId={id} initialLogs={activity} />
       </div>
     </div>

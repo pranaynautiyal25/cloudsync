@@ -1,8 +1,8 @@
 import { NavLink } from 'react-router-dom';
 
 const LINKS = [
-  { to: '/dashboard', label: 'Instances', end: true },
-  { to: '/dashboard/create/manual', label: 'Create manual' },
+  { to: '/dashboard', label: 'Objects', end: true },
+  { to: '/dashboard/create/manual', label: 'Create Object for testing' },
   { to: '/dashboard/create/automated', label: 'Create automated' },
   { to: '/dashboard/compare', label: 'Compare stats' },
 ];

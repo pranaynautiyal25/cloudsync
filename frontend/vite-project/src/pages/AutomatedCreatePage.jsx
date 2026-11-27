@@ -50,7 +50,7 @@ function summarizeEventPayload(eventName, payload) {
   }
 
   if (payload.message && payload.resource && payload.provider) {
-    return `${payload.message}${payload.instance ? ` | Instance: ${JSON.stringify(payload.instance)}` : ''}`;
+    return `${payload.message}${payload.instance ? ` | Object: ${JSON.stringify(payload.instance)}` : ''}`;
   }
 
   if (payload.message) {
@@ -64,7 +64,7 @@ function summarizeEventPayload(eventName, payload) {
   }
 
   if (payload.provider) {
-    return `${eventName}: ${payload.provider}${payload.instance ? ` | Instance: ${JSON.stringify(payload.instance)}` : ''}`;
+    return `${eventName}: ${payload.provider}${payload.instance ? ` | Object: ${JSON.stringify(payload.instance)}` : ''}`;
   }
 
   return JSON.stringify(payload, null, 2);
@@ -135,7 +135,7 @@ function AutomatedCreatePage() {
 
     const safeInstanceName = (instanceName || '').trim();
     if (!safeInstanceName) {
-      setError('Please enter a name for the instance before creating it.');
+      setError('Please enter a name for the object before creating it.');
       setSubmitting(false);
       return;
     }
@@ -197,11 +197,11 @@ function AutomatedCreatePage() {
 
   return (
     <div className="automated-page">
-      <h2>Create automated</h2>
+      <h2>Create automated object</h2>
 
       <div className="automated-layout">
         <form className="card form-card" onSubmit={submit}>
-          <label htmlFor="instanceName">Instance name</label>
+          <label htmlFor="instanceName">Object name</label>
           <input
             id="instanceName"
             type="text"
